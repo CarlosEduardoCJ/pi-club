@@ -1,73 +1,35 @@
-# Welcome to your Lovable project
+# PI Club
 
-## Project info
+O PI Club é uma rede social escolar feita para estudantes do Piauí.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Faz parte do programa PIBIC Jr, do Governo do Estado do Piauí em parceria com a FAPEPI, e foi desenvolvido por alunos do CETI Manoel Ricardo, em Parnaíba.
 
-## How can I edit this code?
+## O que é
 
-There are several ways of editing your application.
+A ideia é reunir alunos de diferentes escolas estaduais em clubes, como robótica, xadrez, leitura, programação e teatro.
 
-**Use Lovable**
+Dentro do app, o aluno pode publicar no feed da escola ou do clube, seguir colegas, participar de eventos e competições, e conversar em chats de clube e mensagens diretas.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Acesso
 
-Changes made via Lovable will be committed automatically to this repo.
+Só entram pessoas com e-mail institucional: `@aluno.edu.pi.gov.br` para alunos e `@professor.edu.pi.gov.br` para professores.
 
-**Use your preferred IDE**
+Hoje o app está cadastrado com 341 escolas, todos os CETIs do estado.
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## Privacidade
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Não há upload de fotos: cada usuário escolhe um dos 43 avatares, por causa das regras de proteção de dados de menores.
 
-Follow these steps:
+## Equipe
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+- Carlos Eduardo — infraestrutura e banco de dados
+- Ana Júlia — compliance e relatórios
+- Kennedy — análise de dados e testes de qualidade
+- Pedro Henrique — design e comunicação
+- Julia — co-apresentadora
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+A orientação atual é da professora Luciana, desde agosto de 2026.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Tecnologias
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Front-end em React com Tailwind, back-end em Supabase, com banco de dados, autenticação e políticas de acesso por linha. As duas partes são geridas pela plataforma Lovable. O código fica no GitHub.
