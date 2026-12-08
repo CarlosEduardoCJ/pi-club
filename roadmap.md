@@ -2,7 +2,7 @@
 
 - [x] Rotacionar as chaves da conexão Cloud; a versão publicada precisa de nova publicação para incorporar as chaves.
 - [x] Confirmar .env ignorado e fora do índice; prévia autenticada usa chave nova (8 requisições HTTP 200), chave histórica recusada (401), sem erros de execução.
-- [ ] Publicar e verificar a versão pública com as chaves novas; aguardando autorização do Eduardo, sem publicação nesta tarefa.
+- [x] Publicação realizada pelo usuário; versão pública verificada com sessão autenticada: 8 requisições usam chave nova e retornam HTTP 200, chave histórica recusada (401), sem erros de execução; .env segue ignorado e não versionado.
 
 - [x] Trocar a exclusão do autor por DELETE sem retorno de linhas e mostrar erros reais; quatro testes passaram, DELETE 204 autenticado removeu post de teste do feed/perfil e contador voltou de 2 para 1.
 - [x] Consultar policies UPDATE/DELETE e triggers atuais de posts; auditoria de exclusões inexistente, contador ativo.
